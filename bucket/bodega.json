@@ -1,5 +1,5 @@
 {
-  "version": "0.2.29",
+  "version": "0.2.30",
   "description": "Bodega One Code — local-first AI coding agent (TUI + headless). Spawns a bundled backend; no cloud required.",
   "homepage": "https://github.com/Mayimbe07/Bodegaone-CLI",
   "license": "BUSL-1.1",
@@ -10,8 +10,8 @@
   ],
   "architecture": {
     "64bit": {
-      "url": "https://github.com/BodegaoneAI/bodegaone-cli-releases/releases/download/v0.2.29/bodega-windows-amd64.zip",
-      "hash": "678693aa4033fd4e3ebe5efd1bd7701d1ad1199303d1c40499dbd472497865df"
+      "url": "https://github.com/BodegaoneAI/bodegaone-cli-releases/releases/download/v0.2.30/bodega-windows-amd64.zip",
+      "hash": "3755162a02cf301c7f748d63fbe23fc55f34228ea01df2ee8eadf1d99035538e"
     }
   },
   "bin": "bin\\bodega.exe",
